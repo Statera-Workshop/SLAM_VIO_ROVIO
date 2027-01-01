@@ -1,0 +1,36 @@
+{
+  "model": "cpu_sl_rovio_s781",
+  "group": "SLAM",
+  "stage": "S-run",
+  "metric": "trajectory_skill",
+  "value": 0.9385684824298218,
+  "baseline": 0.0,
+  "criteria": {
+    "metric_min": 0.9
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 04:00:41",
+  "extra": {
+    "ate_m": 0.05318087363964071,
+    "ate_reference_m": 0.8656936332215454,
+    "reference": "still",
+    "path_points": 320,
+    "seconds_per_run": 33.9,
+    "light_reimplementation": true,
+    "data": "simulated",
+    "seed": 781,
+    "landmark_updates": 6328,
+    "updates_rejected": 79,
+    "gyro_bias_error": 0.00020125178512320587,
+    "acc_bias_error": 0.032059442546291485,
+    "ate_imu_only_m": 32.42143405462697,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.019,
+  "end": "2027-01-02 04:01:49"
+}
